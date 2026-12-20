@@ -1,0 +1,10 @@
+{
+  "name": "Ror Phone Music",
+  "author": "Rorenheim",
+  "flags": [],
+  "api_version": 1,
+  "publish": {
+    "tags": ["audio", "utility"],
+    "description": "Cast music from your phone over Wi-Fi to this PC (DLNA / UPnP receiver). A failure stays inside this plugin."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ror-phone-music",
+  "version": "0.1.0",
+  "description": "DLNA receiver so a phone on the same Wi-Fi can cast music to this PC",
+  "type": "module",
+  "author": "Rorenheim",
+  "license": "BSD-3-Clause",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Rorenheim/ror-phone-music"
+  }
+}
